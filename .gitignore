@@ -27,3 +27,6 @@ assets/doodle/blue_raw.png
 .idea/
 assets/doodle/word_drafts.png
 assets/doodle/word_settings.png
+
+# 允许分发目录下的安装包
+!dist/*.apk
