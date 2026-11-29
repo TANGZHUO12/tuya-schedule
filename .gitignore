@@ -1,0 +1,29 @@
+# ── 构建产物 ──
+tuya-schedule/.gradle/
+tuya-schedule/build/
+tuya-schedule/*/build/
+tuya-schedule/local.properties
+
+# ── 安装包（走 Release/附件，不入库）──
+*.apk
+*.aab
+*.ipa
+
+# ── 素材原图（体积大，只保留 512px 成品）──
+assets/doodle/*_v1.png
+assets/doodle/*_v2.png
+assets/doodle/*_raw.png
+assets/doodle/frame_*.png
+assets/doodle/red_raw.png
+assets/doodle/orange_raw.png
+assets/doodle/yellow_raw.png
+assets/doodle/green_raw.png
+assets/doodle/blue_raw.png
+
+# ── 系统与本地 ──
+.DS_Store
+*.log
+*.iml
+.idea/
+assets/doodle/word_drafts.png
+assets/doodle/word_settings.png
